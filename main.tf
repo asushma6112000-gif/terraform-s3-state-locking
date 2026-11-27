@@ -9,6 +9,7 @@ terraform {
     bucket = "sushma-terraform-workspace-2026"
     key    = "workspace.statefile"
     region = "us-east-1"
+    dynamodb_table =  "dynamodb-state-locking"
   }
 }
 
