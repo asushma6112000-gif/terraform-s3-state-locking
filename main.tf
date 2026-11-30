@@ -6,10 +6,10 @@ provider "aws" {
 }
 terraform {
   backend "s3" {
-    bucket = "sushma-terraform-workspace-2026"
+    bucket = "sushma-terraform-rds-lab-2026"
     key    = "workspace.statefile"
     region = "us-east-1"
-    dynamodb_table =  "dynamodb-state-locking"
+    # dynamodb_table =  "dynamodb-state-locking"
   }
 }
 
